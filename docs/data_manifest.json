@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-14T10:04:36Z",
-  "dataThrough": "2026-12-14",
+  "generatedAt": "2026-12-15T16:07:35Z",
+  "dataThrough": "2026-12-15",
   "assets": [
     {
       "id": "BTC",
@@ -18,8 +18,8 @@
         },
         {
           "path": "prices/BTC.2026.csv",
-          "sha256": "96b536a9ce645cd506fa78d5ae25796840ad7b726d7fc4b955aa0162c1be5587",
-          "bytes": 6561
+          "sha256": "1fe8af71ded421a724e08a2ab0dbdcadf0e86ad7c86b1a2b2dfcdac31739a710",
+          "bytes": 6580
         }
       ]
     },
@@ -38,8 +38,8 @@
         },
         {
           "path": "prices/ETH.2026.csv",
-          "sha256": "dc45c747216c6cc6f1b27ae705fbfd14ec8530a111977a61076a9caa6e682627",
-          "bytes": 6583
+          "sha256": "e12a88e07046a992da4a39114fc552d682f4ca959556d993295570f429df304a",
+          "bytes": 6602
         }
       ]
     },
@@ -418,8 +418,8 @@
         },
         {
           "path": "prices/AAPL.2026.csv",
-          "sha256": "21966fd5924cdba48101df1d5ed61c357e312a9ba124d707ce571cf9caa1e848",
-          "bytes": 4264
+          "sha256": "5907db6d1ad14c2a366d7c4e792cd914214e5c67c3d760e678765b06e7c382cc",
+          "bytes": 4300
         }
       ]
     },
@@ -438,8 +438,8 @@
         },
         {
           "path": "prices/AMZN.2026.csv",
-          "sha256": "5b07965bebb12436cc72b498721490f12af4ccd2e3de0232ee27ce11b611d210",
-          "bytes": 4257
+          "sha256": "82fe73683757c4e7f6bd1428b8fde183a7625b2ad32ad75ef4fb6b2417364f56",
+          "bytes": 4293
         }
       ]
     },
@@ -458,8 +458,8 @@
         },
         {
           "path": "prices/GOOGL.2026.csv",
-          "sha256": "277f07b41e97fb56c9fb1a50239c884bf9b99f08f766f367e1245c6e0e8e95d0",
-          "bytes": 4254
+          "sha256": "1457ecd12556d3821be9dfd9c54541f4726c8517599f5c8c649da2ce8f74bdc2",
+          "bytes": 4290
         }
       ]
     },
@@ -478,8 +478,8 @@
         },
         {
           "path": "prices/META.2026.csv",
-          "sha256": "f5992d746e142aa85cdb3fb8714017ceea4a012a6f4ae9cb1e9974a7eee2c1a3",
-          "bytes": 4264
+          "sha256": "fb23590fa096dd85486275ebf5dc52b57fa6655d61151d2ab44ae061ab74412b",
+          "bytes": 4300
         }
       ]
     },
@@ -498,8 +498,8 @@
         },
         {
           "path": "prices/MSFT.2026.csv",
-          "sha256": "57fceb37b87e5e587963b111d9942ad09ed2d4580e047243a7b484260ba2e720",
-          "bytes": 4257
+          "sha256": "a18c8f0646fc0a5729ce430535995f0b3f986a35a0e51e43c9cdbb418a248510",
+          "bytes": 4293
         }
       ]
     },
@@ -518,8 +518,8 @@
         },
         {
           "path": "prices/NVDA.2026.csv",
-          "sha256": "4dc88d642b465841bfdea88f9b6c29e51c94c8020c9e3ff0ccd9e5ab8e6c173a",
-          "bytes": 4267
+          "sha256": "eca5ebd9b1ddc55967bde1b0aed2d4c838c7e748ce9de322eb0fa042096f3557",
+          "bytes": 4303
         }
       ]
     },
@@ -538,8 +538,8 @@
         },
         {
           "path": "prices/TSLA.2026.csv",
-          "sha256": "1d8bfd2c0a19f021ee4d0571880286bf46109ba48ef84ed41ca4a3309e03d0c8",
-          "bytes": 4255
+          "sha256": "64abba9cdadc755800e9d2f631826dbb766acaa15ef7854ee1d5056cd35c0e2b",
+          "bytes": 4292
         }
       ]
     }
