@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T02:28:52Z",
-  "dataThrough": "2026-12-26",
+  "generatedAt": "2026-12-27T01:45:03Z",
+  "dataThrough": "2026-12-27",
   "assets": [
     {
       "id": "BTC",
@@ -18,8 +18,8 @@
         },
         {
           "path": "prices/BTC.2026.csv",
-          "sha256": "813e87d5d1b73cbabc1162dcad239546d5d3902ca259a13103ab8cd60f44d1dc",
-          "bytes": 6770
+          "sha256": "0a4302c171486ef08d7c2c4cab8c48b117129869f1db9bae99b8c2a2b3ab45e8",
+          "bytes": 6789
         }
       ]
     },
@@ -38,8 +38,8 @@
         },
         {
           "path": "prices/ETH.2026.csv",
-          "sha256": "2ce4b69fd014edc8b0c90cc85b7868e19b6065d1ce3d398a5aa40f5d6c1b4f5b",
-          "bytes": 6789
+          "sha256": "4ab279886de483d6213efc9f55b7ecaa23df5feb076147c3da85e9b516995d1a",
+          "bytes": 6807
         }
       ]
     },
