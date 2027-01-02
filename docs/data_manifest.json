@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2027-01-01T02:58:52Z",
-  "dataThrough": "2027-01-01",
+  "generatedAt": "2027-01-02T02:47:45Z",
+  "dataThrough": "2027-01-02",
   "assets": [
     {
       "id": "BTC",
@@ -13,12 +13,12 @@
       "files": [
         {
           "path": "prices/BTC.hist.csv",
-          "sha256": "8cc8b9a3b99446f31461be748b35c2135c888072d5fa381b99590a7e6d985efb",
-          "bytes": 84408
+          "sha256": "7eb7179969384f322429aff83433898af404386b74c8aa2ae7e90c6438fe047c",
+          "bytes": 84427
         },
         {
           "path": "prices/BTC.2027.csv",
-          "sha256": "af1b15dbf69d9b8ee1d29511154ffc49ff7a7a7e055071a66ae68d571937bff3",
+          "sha256": "d6388876bcbcd531755b76607ecb66e02421999fb022d170aaef1aefbedfd8f9",
           "bytes": 30
         }
       ]
@@ -33,12 +33,12 @@
       "files": [
         {
           "path": "prices/ETH.hist.csv",
-          "sha256": "1054c12153d4287623a993ec116684c9019fa32afe49b3b3beea6cb1af49f4e6",
-          "bytes": 63048
+          "sha256": "9caabe7b41abb4d5885c33f9f671419323e42e13f62b0489cfa558961c2450c7",
+          "bytes": 63067
         },
         {
           "path": "prices/ETH.2027.csv",
-          "sha256": "28c09f5232b2008155bbb64a5bdf88dbfc733dd2f2e65d797136352812fc3cc2",
+          "sha256": "0ad8e3a57b6f1f6e1aa27559d9e47c688039c2ac4da62f8bfa30911758e5d169",
           "bytes": 30
         }
       ]
